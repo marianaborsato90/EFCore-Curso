@@ -29,6 +29,38 @@ namespace FuscaFilmes.API.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Diretores");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Name = "Christopher Nolan"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Name = "Steven Spielberg"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Name = "Quentin Tarantino"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Name = "Martin Scorsese"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Name = "James Cameron"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Name = "Greta Gerwig"
+                        });
                 });
 
             modelBuilder.Entity("FuscaFilmes.API.Entities.Filme", b =>
@@ -52,6 +84,134 @@ namespace FuscaFilmes.API.Migrations
                     b.HasIndex("DiretorId");
 
                     b.ToTable("Filmes");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Ano = 2010,
+                            DiretorId = 1,
+                            Titulo = "Inception"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Ano = 2014,
+                            DiretorId = 1,
+                            Titulo = "Interstellar"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Ano = 2008,
+                            DiretorId = 1,
+                            Titulo = "The Dark Knight"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Ano = 1993,
+                            DiretorId = 2,
+                            Titulo = "Jurassic Park"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Ano = 1982,
+                            DiretorId = 2,
+                            Titulo = "E.T. the Extra-Terrestrial"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Ano = 1993,
+                            DiretorId = 2,
+                            Titulo = "Schindler's List"
+                        },
+                        new
+                        {
+                            Id = 7,
+                            Ano = 1994,
+                            DiretorId = 3,
+                            Titulo = "Pulp Fiction"
+                        },
+                        new
+                        {
+                            Id = 8,
+                            Ano = 2003,
+                            DiretorId = 3,
+                            Titulo = "Kill Bill: Vol. 1"
+                        },
+                        new
+                        {
+                            Id = 9,
+                            Ano = 2012,
+                            DiretorId = 3,
+                            Titulo = "Django Unchained"
+                        },
+                        new
+                        {
+                            Id = 10,
+                            Ano = 1990,
+                            DiretorId = 4,
+                            Titulo = "Goodfellas"
+                        },
+                        new
+                        {
+                            Id = 11,
+                            Ano = 2019,
+                            DiretorId = 4,
+                            Titulo = "The Irishman"
+                        },
+                        new
+                        {
+                            Id = 12,
+                            Ano = 1976,
+                            DiretorId = 4,
+                            Titulo = "Taxi Driver"
+                        },
+                        new
+                        {
+                            Id = 13,
+                            Ano = 2009,
+                            DiretorId = 5,
+                            Titulo = "Avatar"
+                        },
+                        new
+                        {
+                            Id = 14,
+                            Ano = 1997,
+                            DiretorId = 5,
+                            Titulo = "Titanic"
+                        },
+                        new
+                        {
+                            Id = 15,
+                            Ano = 1984,
+                            DiretorId = 5,
+                            Titulo = "The Terminator"
+                        },
+                        new
+                        {
+                            Id = 16,
+                            Ano = 2017,
+                            DiretorId = 6,
+                            Titulo = "Lady Bird"
+                        },
+                        new
+                        {
+                            Id = 17,
+                            Ano = 2019,
+                            DiretorId = 6,
+                            Titulo = "Little Women"
+                        },
+                        new
+                        {
+                            Id = 18,
+                            Ano = 2023,
+                            DiretorId = 6,
+                            Titulo = "Barbie"
+                        });
                 });
 
             modelBuilder.Entity("FuscaFilmes.API.Entities.Filme", b =>
