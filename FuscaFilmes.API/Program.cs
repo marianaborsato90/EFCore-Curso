@@ -36,4 +36,3 @@ app.DiretoresEndpoints();
 app.FilmesEndpoints();
 
 app.Run();
-
